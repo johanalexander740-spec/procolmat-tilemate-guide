@@ -54,6 +54,7 @@ export function responder(input: string): BotReply {
   const text = r.text.replace(/\$\s?[\d.,]+(\s?COP)?/g, "consulta con un asesor");
   const out: BotReply = { sender: "bot", text, conFuente: true };
   if (r.whatsappCta) out.whatsappCta = r.whatsappCta;
+  if (r.fuentes) out.fuentes = r.fuentes;
   const sug = r.sugerencias?.filter((s: string) => !PRICE_RE.test(norm(s)));
   if (sug && sug.length) out.sugerencias = sug;
   return out;

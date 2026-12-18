@@ -29,4 +29,4 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
-- PROCOLMAT chatbot runs a local rule-based engine (src/engine) over src/data catalog; no AI API, per the imported spec.
+- PROCOLMAT uses a local rule-based engine (src/engine) over src/data, with an optional server-only OpenRouter integration; the fixed allowlist accepts only free models and local mode remains the honest fallback.
